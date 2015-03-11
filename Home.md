@@ -64,3 +64,6 @@ Welcome to the webapi wiki!
 			$("#result_perm").html(html_text);
 		});
 	};
+
+## Requirements
+- jquery
